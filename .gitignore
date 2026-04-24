@@ -1,0 +1,11 @@
+# Folders
+node_modules
+.vscode
+data
+coverage
+snapshots
+dist
+.github
+.git
+# Files
+.env

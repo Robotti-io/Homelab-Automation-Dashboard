@@ -1,0 +1,13 @@
+.vscode/
+.github/
+node_modules/
+coverage/
+snapshots/
+tests/
+data/
+scripts/
+
+.env
+.env.example
+.markdownlint*
+renovate.json
